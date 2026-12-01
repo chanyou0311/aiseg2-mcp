@@ -27,7 +27,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     uv sync --locked --no-dev --no-editable
 
 # --- runtime stage ---------------------------------------------------------------------------
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm@sha256:498829c717b1e59fc42f0e7865eafe4e04ca0f70a3769d4ae70ba218df54507c
 LABEL io.modelcontextprotocol.server.name="io.github.chanyou0311/aiseg2-mcp"
 LABEL org.opencontainers.image.source="https://github.com/chanyou0311/aiseg2-mcp"
 WORKDIR /app
